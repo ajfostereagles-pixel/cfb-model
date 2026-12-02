@@ -35,3 +35,12 @@ game_id,date,home_team,away_team,spread_home,tier,pick_side,gap,home_points,away
 401921732,2026-11-07T02:00:00Z,Arizona State,Northern Colorado,-19.5,strong,away,-3.386868926955124,90.0,63.0,lost,-1.0
 401921719,2026-11-07T02:00:00Z,Miami,Wagner,-39.5,strong,away,-4.424143785609672,83.0,57.0,won,0.9090909090909091
 401920344,2026-11-07T02:30:00Z,Oregon State,California Baptist,-20.5,strong,away,-3.6259791288147447,96.0,68.0,lost,-1.0
+401918948,2026-11-07T17:00:00Z,Louisville,Morehead State,-36.5,strong,away,-4.172384534731194,107.0,57.0,lost,-1.0
+401925707,2026-11-07T17:00:00Z,Winthrop,North Dakota,-9.5,lean,home,2.116846702971536,90.0,93.0,lost,-1.0
+401920411,2026-11-07T22:00:00Z,High Point,Washington State,-13.5,strong,home,3.5689762157637936,83.0,71.0,lost,-1.0
+401922291,2026-11-07T22:30:00Z,UNC Asheville,Western Carolina,3.5,lean,home,2.237042863638128,75.0,83.0,lost,-1.0
+401911186,2026-11-08T00:00:00Z,Dayton,Northern Illinois,-19.5,strong,home,3.7408349067625863,76.0,81.0,lost,-1.0
+401911262,2026-11-08T00:00:00Z,Canisius,St. Bonaventure,9.5,lean,home,2.421310630200437,49.0,88.0,lost,-1.0
+401909513,2026-11-08T00:30:00Z,Georgetown,Maryland,3.5,strong,home,3.2409451353900582,86.0,74.0,won,0.9090909090909091
+401917518,2026-11-08T01:00:00Z,Bradley,Pacific,-1.5,strong,home,3.2208066594479607,52.0,63.0,lost,-1.0
+401911470,2026-11-08T03:00:00Z,UC Irvine,San José State,-8.5,strong,home,3.253302598904277,91.0,79.0,won,0.9090909090909091
