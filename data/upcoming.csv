@@ -1,20 +1,21 @@
 game_id,season,week,date,home_team,away_team,neutral_site,spread_home,total
 401869535,2026,14,2026-12-04 23:00:00,Liberty,Jacksonville State,False,-13.5,50.5
-401869546,2026,14,2026-12-05 00:00:00,Georgia Southern,Louisiana Tech,False,-2.5,52.5
+401869546,2026,14,2026-12-05 00:00:00,Georgia Southern,Louisiana Tech,False,-3.0,51.5
 401869533,2026,14,2026-12-05 01:00:00,Utah,Texas Tech,True,-2.5,61.5
-401869542,2026,14,2026-12-05 01:00:00,Boise State,San Diego State,False,-16.5,57.5
+401869542,2026,14,2026-12-05 01:00:00,Boise State,San Diego State,False,-17.5,57.5
 401874049,2026,14,2026-12-05 02:00:00,New Mexico,North Dakota State,False,-7.0,39.5
-401858318,2026,14,2026-12-05 17:00:00,Miami,Wake Forest,True,-3.5,56.5
-401934104,2026,14,2026-12-05 17:00:00,Mercer,North Dakota,False,7.5,57.5
 401934110,2026,14,2026-12-05 17:00:00,Youngstown State,Tennessee Tech,False,-11.5,62.5
+401934104,2026,14,2026-12-05 17:00:00,Mercer,North Dakota,False,7.0,57.5
+401858318,2026,14,2026-12-05 17:00:00,Miami,Wake Forest,True,-3.0,56.5
 401869536,2026,14,2026-12-05 17:00:00,Buffalo,Toledo,True,7.5,49.5
+401934109,2026,14,2026-12-05 19:00:00,Stephen F. Austin,Lehigh,False,-16.5,50.5
 401934108,2026,14,2026-12-05 19:00:00,Lamar,Austin Peay,False,1.5,55.5
-401872642,2026,14,2026-12-05 19:00:00,Prairie View A&M,Alabama A&M,False,-1.5,50.5
-401934109,2026,14,2026-12-05 19:00:00,Stephen F. Austin,Lehigh,False,-16.5,51.5
+401872642,2026,14,2026-12-05 19:00:00,Prairie View A&M,Alabama A&M,False,-1.5,48.5
 401934107,2026,14,2026-12-05 20:00:00,South Dakota State,Weber State,False,-20.5,59.5
 401934105,2026,14,2026-12-05 20:00:00,Montana State,Harvard,False,-18.5,56.5
-401934106,2026,14,2026-12-05 21:00:00,Tarleton State,Montana,False,-6.5,67.5
-401869545,2026,14,2026-12-05 21:00:00,Georgia,Texas,True,-9.5,44.5
-401869532,2026,14,2026-12-06 01:00:00,UTSA,North Texas,False,-7.0,54.5
-401869534,2026,14,2026-12-06 01:00:00,UCLA,Indiana,True,14.0,38.5
-401934103,2026,14,2026-12-06 03:00:00,South Dakota,Northern Arizona,False,-9.5,59.5
+401934106,2026,14,2026-12-05 21:00:00,Tarleton State,Montana,False,-7.0,67.5
+401869545,2026,14,2026-12-05 21:00:00,Georgia,Texas,True,-8.5,43.5
+401869534,2026,14,2026-12-06 01:00:00,Indiana,UCLA,True,-14.0,38.5
+401869532,2026,14,2026-12-06 01:00:00,UTSA,North Texas,False,-6.5,54.5
+401934103,2026,14,2026-12-06 03:00:00,South Dakota,Northern Arizona,False,-8.5,59.5
+401862844,2026,15,2026-12-12 20:00:00,Army,Navy,True,-1.5,40.5
