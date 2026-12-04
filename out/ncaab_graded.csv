@@ -52,3 +52,5 @@ game_id,date,home_team,away_team,spread_home,tier,pick_side,gap,home_points,away
 401912216,2026-12-03T00:00:00Z,Maryland,American University,-18.5,strong,away,-3.8151073724203677,89.0,81.0,won,0.9090909090909091
 401917985,2026-12-03T00:00:00Z,Lamar,UL Monroe,-15.5,lean,home,2.281441239213514,95.0,78.0,won,0.9090909090909091
 401917921,2026-12-03T01:00:00Z,Houston,Central Arkansas,-32.5,lean,away,-2.8613649128559544,77.0,38.0,lost,-1.0
+401916292,2026-12-03T23:00:00Z,Indiana,Western Illinois,-37.5,strong,away,-3.123418981922711,88.0,57.0,won,0.9090909090909091
+401917374,2026-12-04T03:00:00Z,Cal State Fullerton,Sacramento State,-6.5,lean,home,2.3568622273563413,94.0,84.0,won,0.9090909090909091

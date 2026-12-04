@@ -8539,3 +8539,6 @@ game_id,season,week,date,home_team,away_team,home_points,away_points,neutral_sit
 401910088,2027,7,2026-12-03 01:00:00,San Antonio Spurs,Toronto Raptors,120.0,109.0,False,,
 401910083,2027,7,2026-12-03 02:00:00,Phoenix Suns,Sacramento Kings,116.0,101.0,False,,
 401910084,2027,7,2026-12-03 03:30:00,LA Clippers,Minnesota Timberwolves,122.0,124.0,False,,
+401910086,2027,7,2026-12-04 00:30:00,Miami Heat,Washington Wizards,125.0,121.0,False,,
+401910087,2027,7,2026-12-04 01:00:00,Chicago Bulls,Cleveland Cavaliers,104.0,116.0,False,,
+401910089,2027,7,2026-12-04 03:00:00,Portland Trail Blazers,Utah Jazz,118.0,109.0,False,,
