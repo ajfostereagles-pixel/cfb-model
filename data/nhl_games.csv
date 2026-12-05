@@ -8868,3 +8868,7 @@ game_id,season,week,date,home_team,away_team,home_points,away_points,neutral_sit
 401892852,2027,10,2026-12-04 03:00:00,Seattle Kraken,Dallas Stars,4.0,3.0,False,,
 401892853,2027,10,2026-12-04 03:00:00,Vegas Golden Knights,Utah Mammoth,6.0,1.0,False,,
 401892854,2027,10,2026-12-04 03:00:00,Los Angeles Kings,Minnesota Wild,3.0,5.0,False,,
+401892855,2027,10,2026-12-05 00:00:00,New York Islanders,San Jose Sharks,2.0,3.0,False,,
+401892856,2027,10,2026-12-05 01:00:00,St. Louis Blues,Chicago Blackhawks,3.0,0.0,False,,
+401892857,2027,10,2026-12-05 02:00:00,Vancouver Canucks,Buffalo Sabres,4.0,6.0,False,,
+401892858,2027,10,2026-12-05 03:00:00,Anaheim Ducks,Seattle Kraken,7.0,4.0,False,,

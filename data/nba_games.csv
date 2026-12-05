@@ -8542,3 +8542,5 @@ game_id,season,week,date,home_team,away_team,home_points,away_points,neutral_sit
 401910086,2027,7,2026-12-04 00:30:00,Miami Heat,Washington Wizards,125.0,121.0,False,,
 401910087,2027,7,2026-12-04 01:00:00,Chicago Bulls,Cleveland Cavaliers,104.0,116.0,False,,
 401910089,2027,7,2026-12-04 03:00:00,Portland Trail Blazers,Utah Jazz,118.0,109.0,False,,
+401909450,2027,7,2026-12-05 00:00:00,Atlanta Hawks,Philadelphia 76ers,107.0,98.0,False,,
+401909451,2027,7,2026-12-05 02:30:00,Dallas Mavericks,San Antonio Spurs,122.0,129.0,False,,
