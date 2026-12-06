@@ -1,25 +1,25 @@
 game_id,season,week,date,home_team,away_team,neutral_site,spread_home,total,home_ml_prob
-401909452,2027,1,2026-12-06 00:30:00,Detroit Pistons,Boston Celtics,False,5.5,206.5,0.34172236669603906
-401909453,2027,1,2026-12-06 03:00:00,Portland Trail Blazers,Memphis Grizzlies,False,-4.5,223.5,0.6309403437815976
-401937096,2027,1,2026-12-06 20:30:00,Houston Rockets,Phoenix Suns,False,-10.5,220.5,0.7667734640030155
-401937097,2027,1,2026-12-06 22:00:00,Utah Jazz,Milwaukee Bucks,False,-3.5,232.5,0.593369754159424
-401937098,2027,1,2026-12-06 23:00:00,Cleveland Cavaliers,Orlando Magic,False,-2.5,220.5,0.5494975164606677
-401937099,2027,1,2026-12-06 23:00:00,New York Knicks,Washington Wizards,False,-11.5,216.5,0.7960637510301575
-401937100,2027,1,2026-12-07 00:00:00,Minnesota Timberwolves,LA Clippers,False,-7.5,221.5,0.7125755600331872
-401937101,2027,1,2026-12-07 00:00:00,Oklahoma City Thunder,Los Angeles Lakers,False,2.5,224.5,0.4466313398940197
-401937102,2027,1,2026-12-07 02:00:00,Denver Nuggets,Sacramento Kings,False,-14.5,228.5,0.8530528679457121
+401937096,2027,1,2026-12-06 20:30:00,Houston Rockets,Phoenix Suns,False,-9.5,221.5,0.7765195384549394
+401937097,2027,1,2026-12-06 22:00:00,Utah Jazz,Milwaukee Bucks,False,-2.5,231.5,0.5731497418244406
+401937099,2027,1,2026-12-06 23:00:00,New York Knicks,Washington Wizards,False,-10.5,216.5,0.791596342662577
+401937098,2027,1,2026-12-06 23:00:00,Cleveland Cavaliers,Orlando Magic,False,-1.5,221.5,0.5
+401937100,2027,1,2026-12-07 00:00:00,Minnesota Timberwolves,LA Clippers,False,-8.5,217.5,0.7410017365329794
+401937101,2027,1,2026-12-07 00:00:00,Oklahoma City Thunder,Los Angeles Lakers,False,-1.5,224.5,0.5263913593210895
+401937102,2027,1,2026-12-07 02:00:00,Denver Nuggets,Sacramento Kings,False,-14.5,230.5,0.8628808864265929
 401937103,2027,1,2026-12-08 00:00:00,Indiana Pacers,Miami Heat,False,,,
 401937104,2027,1,2026-12-08 00:30:00,Toronto Raptors,Charlotte Hornets,False,,,
 401937106,2027,1,2026-12-08 01:00:00,New Orleans Pelicans,Golden State Warriors,False,,,
 401937105,2027,1,2026-12-08 01:00:00,Chicago Bulls,Brooklyn Nets,False,,,
-401937079,2027,1,2026-12-08 05:00:00,TBD,TBD,False,,,
-401937080,2027,1,2026-12-08 05:00:00,TBD,TBD,False,,,
-401937107,2027,1,2026-12-11 00:00:00,Charlotte Hornets,New York Knicks,False,,,
-401937108,2027,1,2026-12-11 00:00:00,Orlando Magic,Chicago Bulls,False,,,
+401937079,2027,1,2026-12-09 00:00:00,Atlanta Hawks,Boston Celtics,False,3.5,213.5,0.4286110918303603
+401937080,2027,1,2026-12-09 02:30:00,Memphis Grizzlies,San Antonio Spurs,False,7.5,220.5,0.2876083176028181
 401937109,2027,1,2026-12-11 00:00:00,Washington Wizards,Indiana Pacers,False,,,
+401938680,2027,1,2026-12-11 00:00:00,Philadelphia 76ers,Detroit Pistons,False,,,
+401937108,2027,1,2026-12-11 00:00:00,Orlando Magic,Chicago Bulls,False,,,
+401937107,2027,1,2026-12-11 00:00:00,Charlotte Hornets,New York Knicks,False,,,
 401937110,2027,1,2026-12-11 00:30:00,Brooklyn Nets,New Orleans Pelicans,False,,,
 401937111,2027,1,2026-12-11 00:30:00,Miami Heat,Cleveland Cavaliers,False,,,
 401937112,2027,1,2026-12-11 01:00:00,Milwaukee Bucks,Toronto Raptors,False,,,
+401938765,2027,1,2026-12-11 01:00:00,Dallas Mavericks,Portland Trail Blazers,False,,,
 401937113,2027,1,2026-12-11 02:00:00,Phoenix Suns,Oklahoma City Thunder,False,,,
 401937114,2027,1,2026-12-11 03:00:00,Golden State Warriors,Denver Nuggets,False,,,
 401937116,2027,1,2026-12-11 03:00:00,Sacramento Kings,Minnesota Timberwolves,False,,,
@@ -34,3 +34,9 @@ game_id,season,week,date,home_team,away_team,neutral_site,spread_home,total,home
 401910095,2027,1,2026-12-13 02:00:00,Phoenix Suns,Minnesota Timberwolves,False,,,
 401910096,2027,1,2026-12-13 02:30:00,Utah Jazz,Denver Nuggets,False,,,
 401910097,2027,1,2026-12-13 03:00:00,Portland Trail Blazers,Atlanta Hawks,False,,,
+401910098,2027,1,2026-12-13 20:00:00,Brooklyn Nets,Boston Celtics,False,,,
+401910099,2027,1,2026-12-13 20:30:00,Oklahoma City Thunder,Toronto Raptors,False,,,
+401910100,2027,1,2026-12-13 22:00:00,Indiana Pacers,Detroit Pistons,False,,,
+401910101,2027,1,2026-12-13 23:00:00,Chicago Bulls,Houston Rockets,False,,,
+401910102,2027,1,2026-12-14 00:00:00,San Antonio Spurs,LA Clippers,False,,,
+401910103,2027,1,2026-12-14 02:00:00,Sacramento Kings,New Orleans Pelicans,False,,,

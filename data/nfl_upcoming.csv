@@ -1,15 +1,28 @@
 game_id,season,week,date,home_team,away_team,neutral_site,spread_home,total,home_ml_prob
-401873098,2026,1,2026-12-06 18:00:00,Atlanta Falcons,Detroit Lions,False,6.5,53.5,0.27092347873543055
-401873100,2026,1,2026-12-06 18:00:00,Chicago Bears,Jacksonville Jaguars,False,-3.0,43.5,0.5943895717868533
-401873097,2026,1,2026-12-06 18:00:00,Cleveland Browns,Cincinnati Bengals,False,7.0,40.5,0.265517759631281
-401873102,2026,1,2026-12-06 18:00:00,Tennessee Titans,Washington Commanders,False,3.5,42.5,0.3588516746411483
-401873099,2026,1,2026-12-06 18:00:00,New Orleans Saints,Green Bay Packers,False,5.5,43.5,0.2966155607863095
-401873095,2026,1,2026-12-06 18:00:00,New York Giants,San Francisco 49ers,False,6.5,46.5,0.27529203276448666
-401873101,2026,1,2026-12-06 18:00:00,Tampa Bay Buccaneers,Los Angeles Chargers,False,-6.0,41.5,0.7172789896670494
-401873103,2026,1,2026-12-06 21:05:00,Denver Broncos,Miami Dolphins,False,-16.5,36.5,0.9019132961976264
-401873104,2026,1,2026-12-06 21:05:00,Arizona Cardinals,Philadelphia Eagles,False,3.5,37.5,0.3651668007674692
-401873106,2026,1,2026-12-06 21:25:00,Minnesota Vikings,Carolina Panthers,False,-7.0,44.5,0.737315845549065
-401873105,2026,1,2026-12-06 21:25:00,New England Patriots,Buffalo Bills,False,8.5,44.5,0.19944236182446404
-401873107,2026,1,2026-12-07 01:20:00,Pittsburgh Steelers,Houston Texans,False,1.5,36.5,0.4540808303192325
-401873108,2026,1,2026-12-08 01:15:00,Seattle Seahawks,Dallas Cowboys,False,-7.0,51.5,0.7381165047363848
-401873109,2026,1,2026-12-11 01:15:00,New England Patriots,Minnesota Vikings,False,6.0,38.5,0.29121761063976154
+401873098,2026,1,2026-12-06 18:00:00,Atlanta Falcons,Detroit Lions,False,,,
+401873100,2026,1,2026-12-06 18:00:00,Chicago Bears,Jacksonville Jaguars,False,,,
+401873097,2026,1,2026-12-06 18:00:00,Cleveland Browns,Cincinnati Bengals,False,,,
+401873102,2026,1,2026-12-06 18:00:00,Tennessee Titans,Washington Commanders,False,,,
+401873099,2026,1,2026-12-06 18:00:00,New Orleans Saints,Green Bay Packers,False,,,
+401873095,2026,1,2026-12-06 18:00:00,New York Giants,San Francisco 49ers,False,,,
+401873101,2026,1,2026-12-06 18:00:00,Tampa Bay Buccaneers,Los Angeles Chargers,False,,,
+401873103,2026,1,2026-12-06 21:05:00,Denver Broncos,Miami Dolphins,False,-16.5,36.5,0.9156626506024096
+401873104,2026,1,2026-12-06 21:05:00,Arizona Cardinals,Philadelphia Eagles,False,3.5,38.5,0.3520198140142872
+401873106,2026,1,2026-12-06 21:25:00,Minnesota Vikings,Carolina Panthers,False,-6.5,44.5,0.7189858006427227
+401873105,2026,1,2026-12-06 21:25:00,New England Patriots,Buffalo Bills,False,8.5,44.5,0.2136602451838879
+401873107,2026,1,2026-12-07 01:20:00,Pittsburgh Steelers,Houston Texans,False,2.5,36.5,0.4552531483415778
+401873108,2026,1,2026-12-08 01:15:00,Seattle Seahawks,Dallas Cowboys,False,-7.0,51.5,0.7367855937662975
+401873109,2026,1,2026-12-11 01:15:00,New England Patriots,Minnesota Vikings,False,6.0,38.5,
+401873110,2026,1,2026-12-13 18:00:00,Cleveland Browns,Atlanta Falcons,False,-1.5,40.5,
+401873117,2026,1,2026-12-13 18:00:00,Detroit Lions,Tennessee Titans,False,-12.5,55.5,
+401873111,2026,1,2026-12-13 18:00:00,Miami Dolphins,Chicago Bears,False,15.5,44.5,
+401873112,2026,1,2026-12-13 18:00:00,New York Jets,Denver Broncos,False,3.5,42.5,
+401873114,2026,1,2026-12-13 18:00:00,Philadelphia Eagles,Indianapolis Colts,False,-3.5,42.5,
+401873113,2026,1,2026-12-13 18:00:00,Washington Commanders,Houston Texans,False,2.5,46.5,
+401873115,2026,1,2026-12-13 18:00:00,Carolina Panthers,New Orleans Saints,False,-6.5,44.5,
+401873116,2026,1,2026-12-13 18:00:00,Baltimore Ravens,Tampa Bay Buccaneers,False,-1.5,43.5,
+401873119,2026,1,2026-12-13 18:00:00,Cincinnati Bengals,Kansas City Chiefs,False,1.5,48.5,
+401873118,2026,1,2026-12-13 21:05:00,Las Vegas Raiders,Los Angeles Chargers,False,-3.0,42.5,
+401873120,2026,1,2026-12-13 21:25:00,San Francisco 49ers,Los Angeles Rams,False,-3.5,,
+401873121,2026,1,2026-12-13 21:25:00,Seattle Seahawks,New York Giants,False,-7.0,41.5,
+401873122,2026,1,2026-12-14 01:20:00,Green Bay Packers,Buffalo Bills,False,3.0,46.5,

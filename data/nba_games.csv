@@ -8544,3 +8544,5 @@ game_id,season,week,date,home_team,away_team,home_points,away_points,neutral_sit
 401910089,2027,7,2026-12-04 03:00:00,Portland Trail Blazers,Utah Jazz,118.0,109.0,False,,
 401909450,2027,7,2026-12-05 00:00:00,Atlanta Hawks,Philadelphia 76ers,107.0,98.0,False,,
 401909451,2027,7,2026-12-05 02:30:00,Dallas Mavericks,San Antonio Spurs,122.0,129.0,False,,
+401909452,2027,7,2026-12-06 00:30:00,Detroit Pistons,Boston Celtics,103.0,117.0,False,,
+401909453,2027,7,2026-12-06 03:00:00,Portland Trail Blazers,Memphis Grizzlies,88.0,102.0,False,,
