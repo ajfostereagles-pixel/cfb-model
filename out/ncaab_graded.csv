@@ -65,3 +65,6 @@ game_id,date,home_team,away_team,spread_home,tier,pick_side,gap,home_points,away
 401929280,2026-12-06T00:30:00Z,Saint Joseph's,Villanova,9.5,strong,home,3.0877312388170024,68.0,74.0,won,0.9090909090909091
 401920985,2026-12-06T01:00:00Z,Stephen F. Austin,East Texas A&M,-12.5,lean,home,2.529649103962086,73.0,66.0,lost,-1.0
 401909547,2026-12-06T01:00:00Z,Cincinnati,Xavier,-3.5,lean,home,2.4216406905495678,95.0,81.0,won,0.9090909090909091
+401920800,2026-12-06T21:00:00Z,Auburn,Eastern Kentucky,-31.5,strong,away,-3.25028081655768,95.0,60.0,lost,-1.0
+401925833,2026-12-06T21:00:00Z,North Texas,Mississippi Valley State,-22.5,strong,home,3.463848035939076,67.0,60.0,lost,-1.0
+401925868,2026-12-07T00:00:00Z,Missouri State,Tulsa,10.5,lean,home,2.213989887541196,50.0,75.0,lost,-1.0

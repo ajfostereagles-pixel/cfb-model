@@ -1,2 +1,5 @@
 game_id,season,week,date,home_team,away_team,neutral_site,spread_home,total
-401862844,2026,15,2026-12-12 20:00:00,Army,Navy,True,-1.5,38.5
+401862844,2026,15,2026-12-12 20:00:00,Army,Navy,True,1.5,37.5
+401874403,2026,1,2026-12-15 22:30:00,Tulsa,Kennesaw State,True,-7.0,53.5
+401874404,2026,1,2026-12-16 02:00:00,Buffalo,North Texas,True,11.5,58.5
+401932016,2026,1,2026-12-17 00:30:00,Fresno State,South Alabama,True,-6.0,55.5
