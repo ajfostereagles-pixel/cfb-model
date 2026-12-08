@@ -8891,3 +8891,6 @@ game_id,season,week,date,home_team,away_team,home_points,away_points,neutral_sit
 401892875,2027,10,2026-12-07 01:00:00,Anaheim Ducks,Winnipeg Jets,4.0,3.0,False,,
 401892876,2027,10,2026-12-07 01:00:00,Seattle Kraken,Buffalo Sabres,5.0,3.0,False,,
 401892877,2027,10,2026-12-07 18:00:00,New York Islanders,Colorado Avalanche,1.0,2.0,False,,
+401892878,2027,10,2026-12-08 00:00:00,Tampa Bay Lightning,Columbus Blue Jackets,2.0,3.0,False,,
+401892879,2027,10,2026-12-08 00:00:00,New York Rangers,New Jersey Devils,2.0,9.0,False,,
+401892880,2027,10,2026-12-08 02:00:00,Vancouver Canucks,Washington Capitals,2.0,4.0,False,,

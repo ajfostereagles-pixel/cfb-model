@@ -8553,3 +8553,7 @@ game_id,season,week,date,home_team,away_team,home_points,away_points,neutral_sit
 401937100,2027,7,2026-12-07 00:00:00,Minnesota Timberwolves,LA Clippers,105.0,104.0,False,,
 401937101,2027,7,2026-12-07 00:00:00,Oklahoma City Thunder,Los Angeles Lakers,113.0,117.0,False,,
 401937102,2027,7,2026-12-07 02:00:00,Denver Nuggets,Sacramento Kings,115.0,102.0,False,,
+401937103,2027,7,2026-12-08 00:00:00,Indiana Pacers,Miami Heat,138.0,110.0,False,,
+401937104,2027,7,2026-12-08 00:30:00,Toronto Raptors,Charlotte Hornets,117.0,111.0,False,,
+401937105,2027,7,2026-12-08 01:00:00,Chicago Bulls,Brooklyn Nets,91.0,118.0,False,,
+401937106,2027,7,2026-12-08 01:00:00,New Orleans Pelicans,Golden State Warriors,119.0,120.0,False,,
