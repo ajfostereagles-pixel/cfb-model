@@ -8557,3 +8557,5 @@ game_id,season,week,date,home_team,away_team,home_points,away_points,neutral_sit
 401937104,2027,7,2026-12-08 00:30:00,Toronto Raptors,Charlotte Hornets,117.0,111.0,False,,
 401937105,2027,7,2026-12-08 01:00:00,Chicago Bulls,Brooklyn Nets,91.0,118.0,False,,
 401937106,2027,7,2026-12-08 01:00:00,New Orleans Pelicans,Golden State Warriors,119.0,120.0,False,,
+401937079,2027,8,2026-12-09 00:00:00,Atlanta Hawks,Boston Celtics,97.0,111.0,False,,
+401937080,2027,8,2026-12-09 02:30:00,Memphis Grizzlies,San Antonio Spurs,91.0,109.0,False,,
