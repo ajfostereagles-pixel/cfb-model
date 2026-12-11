@@ -81,3 +81,4 @@ game_id,date,home_team,away_team,spread_home,margin_used,gap,tier,pick_side
 401920312,2026-12-10T00:00:00Z,Georgia Tech,The Citadel,-14.5,11.84870622733795,-2.6512937726620507,lean,away
 401920385,2026-12-11T00:00:00Z,Virginia Tech,Maryland Eastern Shore,-36.5,33.113233164162786,-3.3867668358372143,strong,away
 401927394,2026-12-11T01:00:00Z,Howard,Loyola Chicago,1.5,1.2404956535559575,2.7404956535559575,lean,home
+401917566,2026-12-12T02:30:00Z,San Diego,Prairie View A&M,-17.5,15.210514357592247,-2.2894856424077528,lean,away

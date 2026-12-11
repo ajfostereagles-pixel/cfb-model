@@ -1,28 +1,17 @@
 game_id,season,week,date,home_team,away_team,neutral_site,spread_home,total,home_ml_prob
-401892894,2027,1,2026-12-11 00:00:00,Buffalo Sabres,Edmonton Oilers,False,1.5,6.5,0.4826358742837298
-401892895,2027,1,2026-12-11 00:00:00,Montreal Canadiens,Anaheim Ducks,False,-1.5,6.5,0.593369754159424
-401892896,2027,1,2026-12-11 00:00:00,Ottawa Senators,Vegas Golden Knights,False,-1.5,5.5,0.5324675324675325
-401892897,2027,1,2026-12-11 00:00:00,Tampa Bay Lightning,Boston Bruins,False,-1.5,5.5,0.5829926410466066
-401892898,2027,1,2026-12-11 00:00:00,Florida Panthers,Pittsburgh Penguins,False,-1.5,6.5,0.6164383561643836
-401892899,2027,1,2026-12-11 00:00:00,New York Islanders,Calgary Flames,False,-1.5,5.5,0.6092362344582594
-401892900,2027,1,2026-12-11 00:00:00,Columbus Blue Jackets,Minnesota Wild,False,1.5,5.5,0.4066302458405761
-401892901,2027,1,2026-12-11 00:00:00,Winnipeg Jets,Chicago Blackhawks,False,-1.5,6.5,0.6690070210631895
-401892902,2027,1,2026-12-11 02:00:00,Utah Mammoth,St. Louis Blues,False,-1.5,6.5,0.5427435387673957
-401892903,2027,1,2026-12-11 02:00:00,Vancouver Canucks,Nashville Predators,False,1.5,6.5,0.33635187580853815
-401892904,2027,1,2026-12-11 02:30:00,Seattle Kraken,Washington Capitals,False,1.5,6.5,0.3835616438356164
-401892905,2027,1,2026-12-12 00:00:00,Detroit Red Wings,New York Rangers,False,,,
-401892906,2027,1,2026-12-12 00:00:00,Philadelphia Flyers,Calgary Flames,False,,,
-401892907,2027,1,2026-12-12 00:00:00,Carolina Hurricanes,New York Islanders,False,,,
-401892908,2027,1,2026-12-12 03:00:00,San Jose Sharks,Los Angeles Kings,False,,,
-401892909,2027,1,2026-12-12 18:00:00,Boston Bruins,New Jersey Devils,False,,,
+401892905,2027,1,2026-12-12 00:00:00,Detroit Red Wings,New York Rangers,False,-1.5,6.5,0.5173641257162701
+401892906,2027,1,2026-12-12 00:00:00,Philadelphia Flyers,Calgary Flames,False,-1.5,5.5,0.6224665518611737
+401892907,2027,1,2026-12-12 00:00:00,Carolina Hurricanes,New York Islanders,False,-1.5,6.5,0.7600000000000001
+401892908,2027,1,2026-12-12 03:00:00,San Jose Sharks,Los Angeles Kings,False,1.5,6.5,0.4572564612326044
 401892910,2027,1,2026-12-12 18:00:00,Columbus Blue Jackets,Montreal Canadiens,False,,,
-401892911,2027,1,2026-12-12 20:30:00,Tampa Bay Lightning,Pittsburgh Penguins,False,,,
+401892909,2027,1,2026-12-12 18:00:00,Boston Bruins,New Jersey Devils,False,,,
 401892912,2027,1,2026-12-12 20:30:00,Minnesota Wild,Winnipeg Jets,False,,,
+401892911,2027,1,2026-12-12 20:30:00,Tampa Bay Lightning,Pittsburgh Penguins,False,,,
+401892914,2027,1,2026-12-13 00:00:00,Toronto Maple Leafs,Vegas Golden Knights,False,,,
+401892913,2027,1,2026-12-13 00:00:00,Buffalo Sabres,Anaheim Ducks,False,,,
 401892917,2027,1,2026-12-13 00:00:00,Chicago Blackhawks,Utah Mammoth,False,,,
 401892916,2027,1,2026-12-13 00:00:00,Detroit Red Wings,Florida Panthers,False,,,
 401892915,2027,1,2026-12-13 00:00:00,Ottawa Senators,Edmonton Oilers,False,,,
-401892913,2027,1,2026-12-13 00:00:00,Buffalo Sabres,Anaheim Ducks,False,,,
-401892914,2027,1,2026-12-13 00:00:00,Toronto Maple Leafs,Vegas Golden Knights,False,,,
 401892918,2027,1,2026-12-13 01:00:00,Dallas Stars,St. Louis Blues,False,,,
 401892919,2027,1,2026-12-13 02:00:00,Colorado Avalanche,Washington Capitals,False,,,
 401892920,2027,1,2026-12-13 03:00:00,Los Angeles Kings,Vancouver Canucks,False,,,
@@ -36,26 +25,34 @@ game_id,season,week,date,home_team,away_team,neutral_site,spread_home,total,home
 401892928,2027,1,2026-12-15 00:30:00,Montreal Canadiens,Edmonton Oilers,False,,,
 401892929,2027,1,2026-12-15 02:00:00,Colorado Avalanche,Utah Mammoth,False,,,
 401892930,2027,1,2026-12-15 03:00:00,San Jose Sharks,Vancouver Canucks,False,,,
-401892932,2027,1,2026-12-16 00:00:00,Buffalo Sabres,Calgary Flames,False,,,
-401892934,2027,1,2026-12-16 00:00:00,New Jersey Devils,New York Rangers,False,,,
-401892935,2027,1,2026-12-16 00:00:00,Pittsburgh Penguins,Tampa Bay Lightning,False,,,
 401892936,2027,1,2026-12-16 00:00:00,Columbus Blue Jackets,Carolina Hurricanes,False,,,
+401892935,2027,1,2026-12-16 00:00:00,Pittsburgh Penguins,Tampa Bay Lightning,False,,,
+401892934,2027,1,2026-12-16 00:00:00,New Jersey Devils,New York Rangers,False,,,
+401892932,2027,1,2026-12-16 00:00:00,Buffalo Sabres,Calgary Flames,False,,,
 401892931,2027,1,2026-12-16 00:00:00,Boston Bruins,Florida Panthers,False,,,
 401892933,2027,1,2026-12-16 00:30:00,Detroit Red Wings,Los Angeles Kings,False,,,
 401892939,2027,1,2026-12-16 01:00:00,Minnesota Wild,Toronto Maple Leafs,False,,,
-401892937,2027,1,2026-12-16 01:00:00,St. Louis Blues,Winnipeg Jets,False,,,
 401892938,2027,1,2026-12-16 01:00:00,Nashville Predators,Seattle Kraken,False,,,
+401892937,2027,1,2026-12-16 01:00:00,St. Louis Blues,Winnipeg Jets,False,,,
 401892940,2027,1,2026-12-16 02:00:00,Utah Mammoth,New York Islanders,False,,,
 401892941,2027,1,2026-12-16 02:30:00,Dallas Stars,Washington Capitals,False,,,
 401892942,2027,1,2026-12-17 00:30:00,Philadelphia Flyers,New York Rangers,False,,,
-401892943,2027,1,2026-12-17 02:00:00,Colorado Avalanche,New York Islanders,False,,,
 401892944,2027,1,2026-12-17 02:00:00,Anaheim Ducks,Vancouver Canucks,False,,,
+401892943,2027,1,2026-12-17 02:00:00,Colorado Avalanche,New York Islanders,False,,,
 401892945,2027,1,2026-12-17 03:00:00,Vegas Golden Knights,San Jose Sharks,False,,,
+401892946,2027,1,2026-12-18 00:00:00,Boston Bruins,St. Louis Blues,False,,,
+401892947,2027,1,2026-12-18 00:00:00,Tampa Bay Lightning,Calgary Flames,False,,,
+401892951,2027,1,2026-12-18 00:00:00,Columbus Blue Jackets,Seattle Kraken,False,,,
 401892950,2027,1,2026-12-18 00:00:00,Washington Capitals,Detroit Red Wings,False,,,
 401892949,2027,1,2026-12-18 00:00:00,Pittsburgh Penguins,Los Angeles Kings,False,,,
-401892947,2027,1,2026-12-18 00:00:00,Tampa Bay Lightning,Calgary Flames,False,,,
-401892946,2027,1,2026-12-18 00:00:00,Boston Bruins,St. Louis Blues,False,,,
-401892951,2027,1,2026-12-18 00:00:00,Columbus Blue Jackets,Seattle Kraken,False,,,
 401892948,2027,1,2026-12-18 00:30:00,New Jersey Devils,Toronto Maple Leafs,False,,,
 401892952,2027,1,2026-12-18 01:00:00,Edmonton Oilers,Dallas Stars,False,,,
 401892953,2027,1,2026-12-18 02:00:00,Utah Mammoth,Carolina Hurricanes,False,,,
+401891810,2027,1,2026-12-18 18:00:00,Ottawa Senators,Chicago Blackhawks,True,,,
+401892957,2027,1,2026-12-19 00:00:00,Pittsburgh Penguins,Seattle Kraken,False,,,
+401892956,2027,1,2026-12-19 00:00:00,Philadelphia Flyers,Detroit Red Wings,False,,,
+401892955,2027,1,2026-12-19 00:00:00,New York Rangers,Nashville Predators,False,,,
+401892954,2027,1,2026-12-19 00:30:00,Buffalo Sabres,Montreal Canadiens,False,,,
+401892958,2027,1,2026-12-19 01:00:00,Minnesota Wild,Anaheim Ducks,False,,,
+401892959,2027,1,2026-12-19 02:00:00,Colorado Avalanche,Carolina Hurricanes,False,,,
+401892960,2027,1,2026-12-19 03:00:00,Vegas Golden Knights,New York Islanders,False,,,
